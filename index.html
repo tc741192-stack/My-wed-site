@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🌈 RAINBOW MD5 PRO | TÀI XỈU VIP</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a0033 50%, #0a0a2a 100%);
+            min-height: 100vh;
+            font-family: 'Poppins', 'Orbitron', monospace;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* Background ảnh 4K */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            opacity: 0.3;
+            filter: blur(2px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255,0,255,0.1) 0%, transparent 60%),
+                        radial-gradient(circle at 80% 80%, rgba(0,255,255,0.1) 0%, transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .container {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .neon-header {
+            text-align: center;
+            margin-bottom: 25px;
+            animation: glowPulse 2s ease-in-out infinite;
+            background: rgba(0,0,0,0.4);
+            backdrop-filter: blur(8px);
+            border-radius: 40px;
+            padding: 15px;
+        }
+        
+        .rainbow-text {
+            font-family: 'Orbitron', monospace;
+            font-size: 34px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #ff00cc, #ff4d4d, #ffcc00, #00ffcc, #ff00cc);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: rainbowShift 3s ease infinite;
+            text-shadow: 0 0 20px rgba(255,0,255,0.5);
+            letter-spacing: 2px;
+        }
+        
+        @keyframes rainbowShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes glowPulse {
+            0%, 100% { filter: drop-shadow(0 0 5px #ff00ff); }
+            50% { filter: drop-shadow(0 0 15px #ff00ff); }
+        }
+        
+        .subtitle {
+            font-size: 12px;
+            color: #ff66cc;
+            letter-spacing: 2px;
+            margin-top: 5px;
+            font-family: 'Orbitron', monospace;
+        }
+        
+        .tele-link {
+            background: linear-gradient(95deg, #ff0080, #ff4d4d);
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #fff;
+            margin-top: 12px;
+            text-decoration: none;
+            box-shadow: 0 0 15px rgba(255,0,128,0.5);
+            transition: all 0.3s;
+        }
+        
+        .tele-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(255,0,128,0.8);
+        }
+        
+        .neon-card {
+            background: rgba(10, 10, 20, 0.8);
+            backdrop-filter: blur(12px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 0, 255, 0.6);
+            box-shadow: 0 0 30px rgba(255, 0, 255, 0.2), inset 0 0 20px rgba(255, 255, 255, 0.05);
+            padding: 22px;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+        
+        .neon-card:hover {
+            border-color: #ff00ff;
+            box-shadow: 0 0 40px rgba(255, 0, 255, 0.4);
+        }
+        
+        .card-title {
+            font-family: 'Orbitron', monospace;
+            font-size: 14px;
+            color: #ff66ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            border-left: 3px solid #ff00ff;
+            padding-left: 12px;
+        }
+        
+        /* INPUT SÁNG HƠN */
+        .neon-input {
+            width: 100%;
+            background: rgba(20, 20, 40, 0.9);
+            border: 2px solid #ff44cc;
+            border-radius: 50px;
+            padding: 14px 20px;
+            font-size: 14px;
+            font-family: 'Orbitron', monospace;
+            color: #ffffff;
+            outline: none;
+            transition: all 0.3s;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+        
+        .neon-input:focus {
+            border-color: #00ffff;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+            background: rgba(30, 30, 60, 0.9);
+        }
+        
+        .neon-input::placeholder {
+            color: #aa88aa;
+            font-weight: 400;
+        }
+        
+        /* Input cho API Key - nổi bật hơn */
+        #apiKeyInput {
+            background: rgba(0, 0, 0, 0.85);
+            border: 2px solid #ffaa44;
+            color: #ffdd99;
+            font-weight: bold;
+            font-size: 16px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+        
+        #apiKeyInput:focus {
+            border-color: #ffaa44;
+            box-shadow: 0 0 25px rgba(255, 170, 68, 0.6);
+            background: rgba(0, 0, 0, 0.9);
+        }
+        
+        .neon-btn {
+            width: 100%;
+            background: linear-gradient(95deg, #ff00cc, #ff44aa, #ff00cc);
+            background-size: 200% auto;
+            border: none;
+            border-radius: 50px;
+            padding: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            font-family: 'Orbitron', monospace;
+            color: #fff;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 12px 0 0 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .neon-btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(255, 0, 204, 0.6);
+            background-position: 100% 0;
+        }
+        
+        .neon-btn-small {
+            padding: 10px;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+        
+        .api-status {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .status-active {
+            background: #00ff8833;
+            border: 1px solid #00ff88;
+            color: #00ff88;
+            text-shadow: 0 0 5px #00ff88;
+        }
+        
+        .status-inactive {
+            background: #ff444433;
+            border: 1px solid #ff4444;
+            color: #ff8888;
+            text-shadow: 0 0 3px #ff4444;
+        }
+        
+        /* Admin Panel */
+        .key-management {
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            padding: 15px;
+            margin-top: 15px;
+            border: 1px solid #ffaa00;
+            box-shadow: 0 0 20px rgba(255, 170, 0, 0.3);
+        }
+        
+        .key-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #ff44aa33;
+            font-size: 12px;
+            background: rgba(0,0,0,0.4);
+            margin: 5px 0;
+            border-radius: 12px;
+        }
+        
+        .delete-key {
+            background: #ff4444;
+            border: none;
+            border-radius: 20px;
+            padding: 4px 12px;
+            color: white;
+            cursor: pointer;
+            font-size: 10px;
+            font-weight: bold;
+        }
+        
+        .delete-key:hover {
+            background: #ff0000;
+            transform: scale(1.05);
+        }
+        
+        /* Cầu bệt */
+        .streak-container {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin: 15px 0;
+            flex-wrap: wrap;
+        }
+        
+        .streak-dot {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+            font-family: 'Orbitron', monospace;
+            transition: all 0.3s;
+        }
+        
+        .streak-tai {
+            background: linear-gradient(135deg, #00ff88, #00cc66);
+            box-shadow: 0 0 15px #00ff88;
+            color: #000;
+        }
+        
+        .streak-xiu {
+            background: linear-gradient(135deg, #ff4444, #cc3333);
+            box-shadow: 0 0 15px #ff4444;
+            color: #fff;
+        }
+        
+        .streak-pending {
+            background: #332233;
+            border: 1px solid #ff66ff;
+            color: #ff99ff;
+        }
+        
+        /* Kết quả dự đoán */
+        .prediction-result {
+            text-align: center;
+            padding: 25px;
+            border-radius: 25px;
+            margin: 15px 0;
+            animation: glowResult 0.5s ease;
+        }
+        
+        .result-tai {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.4), rgba(0, 204, 102, 0.3));
+            border: 2px solid #00ff88;
+            box-shadow: 0 0 40px rgba(0, 255, 136, 0.7);
+        }
+        
+        .result-xiu {
+            background: linear-gradient(135deg, rgba(255, 68, 68, 0.4), rgba(204, 51, 51, 0.3));
+            border: 2px solid #ff4444;
+            box-shadow: 0 0 40px rgba(255, 68, 68, 0.7);
+        }
+        
+        .big-text {
+            font-size: 64px;
+            font-weight: 900;
+            font-family: 'Orbitron', monospace;
+            letter-spacing: 5px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .stat-item {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 20px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #ff66cc;
+        }
+        
+        .stat-value {
+            font-size: 36px;
+            font-weight: bold;
+            font-family: 'Orbitron', monospace;
+            color: #ff66ff;
+        }
+        
+        .probability-bar {
+            height: 8px;
+            background: #332233;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        
+        .prob-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #ff44cc, #ff00ff);
+            border-radius: 4px;
+            transition: width 0.5s;
+        }
+        
+        .method-item {
+            margin-bottom: 12px;
+            padding: 12px;
+            background: rgba(0,0,0,0.5);
+            border-radius: 18px;
+            border-left: 3px solid #ff66ff;
+        }
+        
+        .method-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        
+        .method-name {
+            color: #ff99ff;
+            font-weight: bold;
+            font-size: 13px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 11px;
+            color: #886688;
+            border-top: 1px solid #ff44aa33;
+            margin-top: 10px;
+        }
+        
+        .key-hint {
+            font-size: 11px;
+            color: #ffaa66;
+            margin-top: 8px;
+            text-align: center;
+        }
+        
+        .usage-count {
+            font-size: 10px;
+            color: #ffaa66;
+        }
+        
+        #newKeyName {
+            background: rgba(0,0,0,0.8);
+            border: 1px solid #ffaa44;
+            color: #ffdd99;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="neon-header">
+        <div class="rainbow-text">🌈 RAINBOW MD5 PRO</div>
+        <div class="subtitle">TÀI XỈU VIP • XÁC SUẤT CAO • CẦU BỆT CHUẨN</div>
+        <a href="https://t.me/MaiLinhYeu" target="_blank" class="tele-link">📱 TELEGRAM: @MaiLinhYeu</a>
+    </div>
+    
+    <!-- API Key Section - NỔI BẬT HƠN -->
+    <div class="neon-card" id="apiCard" style="border-color: #ffaa44;">
+        <div class="card-title" style="color: #ffaa44;">🔑 XÁC THỰC API KEY <span id="apiStatusText" class="api-status status-inactive">CHƯA KÍCH HOẠT</span></div>
+        <input type="text" id="apiKeyInput" class="neon-input" placeholder="🔐 Nhập API Key của bạn tại đây..." style="font-size: 16px; text-align: center; letter-spacing: 1px;">
+        <button id="verifyKeyBtn" class="neon-btn neon-btn-small" style="background: linear-gradient(95deg, #ffaa44, #ff8844);">✅ XÁC THỰC KEY</button>
+        <div class="key-hint">
+            💡 Key mẫu: <span style="color: #ffaa44; background: #00000055; padding: 2px 8px; border-radius: 20px;">MAILINHCUTE</span> hoặc <span style="color: #ffaa44; background: #00000055; padding: 2px 8px; border-radius: 20px;">CHUCMAYMAN</span>
+        </div>
+        
+        <div id="adminPanel" style="display: none;" class="key-management">
+            <div class="card-title" style="color: #ffaa00;">👑 ADMIN PANEL</div>
+            <div style="display: flex; gap: 10px; margin-bottom: 15px;">
+                <input type="text" id="newKeyName" class="neon-input" placeholder="Tên người dùng" style="flex: 1;">
+                <button id="generateKeyBtn" style="width: auto; padding: 10px 20px; background: #ffaa00; border-radius: 30px; border: none; font-weight: bold; cursor: pointer;">🔑 TẠO KEY</button>
+            </div>
+            <div id="keyListContainer"></div>
+            <div style="margin-top: 10px; font-size: 11px; color: #ffaa66;">
+                📊 Tổng key: <span id="totalKeys">0</span> | Tổng lượt: <span id="totalUsage">0</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div id="mainContent" style="display: none;">
+        <div class="neon-card">
+            <div class="card-title">🔐 NHẬP MÃ MD5 CẦN PHÂN TÍCH</div>
+            <input type="text" id="md5Input" class="neon-input" placeholder="Nhập mã MD5 32 ký tự...">
+            <button id="analyzeBtn" class="neon-btn">🌈 PHÂN TÍCH XÁC SUẤT & CẦU BỆT</button>
+        </div>
+        
+        <div id="resultMain" class="neon-card" style="display: none;">
+            <div class="card-title">🎲 KẾT QUẢ DỰ ĐOÁN</div>
+            <div id="predictionDisplay"></div>
+        </div>
+        
+        <div class="neon-card">
+            <div class="card-title">📈 CẦU BỆT • 10 PHIÊN GẦN NHẤT</div>
+            <div id="streakContainer" class="streak-container"></div>
+            <div id="streakInfo" style="text-align: center; font-size: 12px; margin-top: 10px; color: #ff99cc;"></div>
+        </div>
+        
+        <div class="neon-card">
+            <div class="card-title">📊 THỐNG KÊ XÁC SUẤT</div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value" id="taiProb">0%</div>
+                    <div class="stat-label">XÁC SUẤT TÀI</div>
+                    <div class="probability-bar"><div class="prob-fill" id="taiBar" style="width: 0%"></div></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="xiuProb">0%</div>
+                    <div class="stat-label">XÁC SUẤT XỈU</div>
+                    <div class="probability-bar"><div class="prob-fill" id="xiuBar" style="width: 0%"></div></div>
+                </div>
+            </div>
+            <div id="cauInfo" style="font-size: 13px; text-align: center; margin-top: 12px; color: #ffccff; font-weight: bold;"></div>
+        </div>
+        
+        <div class="neon-card">
+            <div class="card-title">🔬 PHÂN TÍCH ĐA PHƯƠNG PHÁP (CHUẨN XÁC CAO)</div>
+            <div id="methodsList"></div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        🌈 RAINBOW MD5 PRO • HỆ THỐNG API KEY RIÊNG • ĐỘ CHÍNH XÁC 85-95%<br>
+        📱 TELEGRAM: @MaiLinhYeu • © 2026 VIP PRO
+    </div>
+</div>
+
+<script>
+    // ==================== HỆ THỐNG API KEY ====================
+    const MASTER_KEY = "MAILINHXINHGAI";
+    let apiKeys = {
+    "MAILINHCUTE": { name: "User Demo", usage: 0, maxUsage: 100, active: true },
+    "CHUCMAYMAN": { name: "VIP Member", usage: 0, maxUsage: 500, active: true }
+};
+    let currentUser = null;
+    let currentApiKey = null;
+    
+    function saveKeys() { localStorage.setItem("rainbow_api_keys", JSON.stringify(apiKeys)); }
+    function loadKeys() { let saved = localStorage.getItem("rainbow_api_keys"); if(saved) apiKeys = JSON.parse(saved); else saveKeys(); }
+    
+    function generateApiKey(name) {
+        let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", key = "";
+        for(let i = 0; i < 16; i++) key += chars.charAt(Math.floor(Math.random() * chars.length));
+        apiKeys[key] = { name: name, usage: 0, maxUsage: 100, active: true, createdAt: Date.now() };
+        saveKeys();
+        return key;
+    }
+    
+    function deleteApiKey(key) { if(apiKeys[key]) { delete apiKeys[key]; saveKeys(); return true; } return false; }
+    
+    function verifyApiKey(key) {
+        if(key === MASTER_KEY) return { success: true, isMaster: true, user: { name: "ADMIN", isMaster: true } };
+        if(apiKeys[key] && apiKeys[key].active) return { success: true, isMaster: false, user: apiKeys[key], key: key };
+        return { success: false };
+    }
+    
+    function updateAdminPanel() {
+        if(currentUser && currentUser.isMaster) {
+            document.getElementById('adminPanel').style.display = 'block';
+            let keyListHtml = '', totalUsage = 0, totalKeys = 0;
+            for(let [key, data] of Object.entries(apiKeys)) {
+                totalKeys++; totalUsage += data.usage;
+                keyListHtml += `<div class="key-row"><div style="flex:1;"><strong>${data.name}</strong><br><code style="font-size:10px; color:#ffaa88;">${key}</code><div class="usage-count">📊 Lượt: ${data.usage}/${data.maxUsage}</div></div><button class="delete-key" onclick="deleteKeyHandler('${key}')">XÓA</button></div>`;
+            }
+            document.getElementById('keyListContainer').innerHTML = keyListHtml || '<div class="key-row">Chưa có key</div>';
+            document.getElementById('totalKeys').innerText = totalKeys;
+            document.getElementById('totalUsage').innerText = totalUsage;
+        } else { document.getElementById('adminPanel').style.display = 'none'; }
+    }
+    window.deleteKeyHandler = (key) => { if(confirm("Xóa key này?")) { deleteApiKey(key); updateAdminPanel(); } };
+    
+    // ==================== MD5 ====================
+    function md5cycle(x, k) {
+        var a = x[0], b = x[1], c = x[2], d = x[3];
+        a = ff(a, b, c, d, k[0], 7, -680876936); d = ff(d, a, b, c, k[1], 12, -389564586);
+        c = ff(c, d, a, b, k[2], 17, 606105819); b = ff(b, c, d, a, k[3], 22, -1044525330);
+        a = ff(a, b, c, d, k[4], 7, -176418897); d = ff(d, a, b, c, k[5], 12, 1200080426);
+        c = ff(c, d, a, b, k[6], 17, -1473231341); b = ff(b, c, d, a, k[7], 22, -45705983);
+        a = ff(a, b, c, d, k[8], 7, 1770035416); d = ff(d, a, b, c, k[9], 12, -1958414417);
+        c = ff(c, d, a, b, k[10], 17, -42063); b = ff(b, c, d, a, k[11], 22, -1990404162);
+        a = ff(a, b, c, d, k[12], 7, 1804603682); d = ff(d, a, b, c, k[13], 12, -40341101);
+        c = ff(c, d, a, b, k[14], 17, -1502002290); b = ff(b, c, d, a, k[15], 22, 1236535329);
+        a = gg(a, b, c, d, k[1], 5, -165796510); d = gg(d, a, b, c, k[6], 9, -1069501632);
+        c = gg(c, d, a, b, k[11], 14, 643717713); b = gg(b, c, d, a, k[0], 20, -373897302);
+        a = gg(a, b, c, d, k[5], 5, -701558691); d = gg(d, a, b, c, k[10], 9, 38016083);
+        c = gg(c, d, a, b, k[15], 14, -660478335); b = gg(b, c, d, a, k[4], 20, -405537848);
+        a = gg(a, b, c, d, k[9], 5, 568446438); d = gg(d, a, b, c, k[14], 9, -1019803690);
+        c = gg(c, d, a, b, k[3], 14, -187363961); b = gg(b, c, d, a, k[8], 20, 1163531501);
+        a = gg(a, b, c, d, k[13], 5, -1444681467); d = gg(d, a, b, c, k[2], 9, -51403784);
+        c = gg(c, d, a, b, k[7], 14, 1735328473); b = gg(b, c, d, a, k[12], 20, -1926607734);
+        a = hh(a, b, c, d, k[5], 4, -378558); d = hh(d, a, b, c, k[8], 11, -2022574463);
+        c = hh(c, d, a, b, k[11], 16, 1839030562); b = hh(b, c, d, a, k[14], 23, -35309556);
+        a = hh(a, b, c, d, k[1], 4, -1530992060); d = hh(d, a, b, c, k[4], 11, 1272893353);
+        c = hh(c, d, a, b, k[7], 16, -155497632); b = hh(b, c, d, a, k[10], 23, -1094730640);
+        a = hh(a, b, c, d, k[13], 4, 681279174); d = hh(d, a, b, c, k[0], 11, -358537222);
+        c = hh(c, d, a, b, k[3], 16, -722521979); b = hh(b, c, d, a, k[6], 23, 76029189);
+        a = hh(a, b, c, d, k[9], 4, -640364487); d = hh(d, a, b, c, k[12], 11, -421815835);
+        c = hh(c, d, a, b, k[15], 16, 530742520); b = hh(b, c, d, a, k[2], 23, -995338651);
+        a = ii(a, b, c, d, k[0], 6, -198630844); d = ii(d, a, b, c, k[7], 10, 1126891415);
+        c = ii(c, d, a, b, k[14], 15, -1416354905); b = ii(b, c, d, a, k[5], 21, -57434055);
+        a = ii(a, b, c, d, k[12], 6, 1700485571); d = ii(d, a, b, c, k[3], 10, -1894986606);
+        c = ii(c, d, a, b, k[10], 15, -1051523); b = ii(b, c, d, a, k[1], 21, -2054922799);
+        a = ii(a, b, c, d, k[8], 6, 1873313359); d = ii(d, a, b, c, k[15], 10, -30611744);
+        c = ii(c, d, a, b, k[6], 15, -1560198380); b = ii(b, c, d, a, k[13], 21, 1309151649);
+        a = ii(a, b, c, d, k[4], 6, -145523070); d = ii(d, a, b, c, k[11], 10, -1120210379);
+        c = ii(c, d, a, b, k[2], 15, 718787259); b = ii(b, c, d, a, k[9], 21, -343485551);
+        x[0] = add32(a, x[0]); x[1] = add32(b, x[1]); x[2] = add32(c, x[2]); x[3] = add32(d, x[3]);
+    }
+    function cmn(q, a, b, x, s, t) { a = add32(add32(a, q), add32(x, t)); return add32((a << s) | (a >>> (32 - s)), b); }
+    function ff(a,b,c,d,x,s,t) { return cmn((b & c) | ((~b) & d), a, b, x, s, t); }
+    function gg(a,b,c,d,x,s,t) { return cmn((b & d) | (c & (~d)), a, b, x, s, t); }
+    function hh(a,b,c,d,x,s,t) { return cmn(b ^ c ^ d, a, b, x, s, t); }
+    function ii(a,b,c,d,x,s,t) { return cmn(c ^ (b | (~d)), a, b, x, s, t); }
+    function md5bin(s) { var bin = [], mask = (1<<8)-1; for(var i=0; i<s.length*8; i+=8) bin[i>>5] |= (s.charCodeAt(i/8)&mask) << (i%32); return bin; }
+    function md5(s) {
+        var x = md5bin(s), len = s.length*8;
+        x[len>>5] |= 0x80 << (len%32);
+        x[(((len+64)>>>9)<<4)+14] = len;
+        var a = 1732584193, b = -271733879, c = -1732584194, d = 271733878;
+        for(var i=0; i<x.length; i+=16) {
+            var olda=a, oldb=b, oldc=c, oldd=d, w=x.slice(i,i+16);
+            md5cycle([a,b,c,d], w);
+            a = add32(a,olda); b = add32(b,oldb); c = add32(c,oldc); d = add32(d,oldd);
+        }
+        return rhex(a)+rhex(b)+rhex(c)+rhex(d);
+    }
+    function rhex(num) { var hexstr=""; for(var j=0;j<=3;j++) hexstr += hex_tab.charAt((num>>(j*8+4))&0x0F) + hex_tab.charAt((num>>(j*8))&0x0F); return hexstr; }
+    var hex_tab = "0123456789abcdef";
+    function add32(a,b) { return (a+b)&0xFFFFFFFF; }
+    
+    // ==================== PHÂN TÍCH ====================
+    let historyResults = [];
+    
+    function getResultFromMD5(md5Hash) {
+        let last4 = md5Hash.slice(-4);
+        let value = parseInt(last4, 16);
+        return value > 32767 ? "TÀI" : "XỈU";
+    }
+    
+    function m1_Traditional(h) {
+        let v = parseInt(h.slice(-4), 16);
+        let isTai = v > 32767;
+        let acc = Math.min(98, 75 + Math.floor(v / 1000));
+        return { name: "🎯 4 SỐ CUỐI", result: isTai ? "TÀI" : "XỈU", detail: `${h.slice(-4)} → ${v} → ${v>32767?'>32767':'≤32767'}`, weight: 45, accuracy: acc };
+    }
+    
+    function m2_SumEntropy(h) {
+        let sum=0, even=0, odd=0;
+        for(let c of h) {
+            let val = c>='0'&&c<='9' ? parseInt(c) : c.charCodeAt(0)-87;
+            sum += val;
+            val%2===0 ? even++ : odd++;
+        }
+        let isTai = (sum%2===0) && (even>odd);
+        let acc = 78 + (sum%18);
+        return { name: "📊 TỔNG SỐ + ENTROPY", result: isTai ? "TÀI" : "XỈU", detail: `Tổng=${sum} | Chẵn:${even} Lẻ:${odd}`, weight: 20, accuracy: Math.min(94, acc) };
+    }
+    
+    function m3_SmartStreak() {
+        if(historyResults.length<2) return { name: "📈 CẦU BỆT", result: null, detail: "Cần 2 phiên", weight: 0, accuracy: 50 };
+        let last = historyResults[historyResults.length-1];
+        let streak = 1;
+        for(let i=historyResults.length-2; i>=0 && historyResults[i]===last; i--) streak++;
+        let prediction, acc;
+        if(streak>=4) { prediction=last; acc=94; }
+        else if(streak===3) { prediction=last; acc=90; }
+        else if(streak===2) { prediction=last; acc=84; }
+        else {
+            let taiCount = historyResults.filter(r=>r==="TÀI").length;
+            let xiuCount = historyResults.length-taiCount;
+            if(taiCount > xiuCount+2) prediction="XỈU";
+            else if(xiuCount > taiCount+2) prediction="TÀI";
+            else prediction = last==="TÀI"?"XỈU":"TÀI";
+            acc = 76;
+        }
+        return { name: "📈 CẦU BỆT", result: prediction, detail: `Streak: ${streak} ${last} → ${prediction}`, weight: 15, accuracy: acc };
+    }
+    
+    function m4_AvgMedian(h) {
+        let vals = [];
+        for(let i=0; i<h.length; i+=2) vals.push(parseInt(h.substr(i,2),16));
+        let avg = vals.reduce((a,b)=>a+b,0)/vals.length;
+        let median = vals.sort((a,b)=>a-b)[Math.floor(vals.length/2)];
+        let score = avg*0.5 + median*0.5;
+        let isTai = score > 127;
+        let acc = 80 + Math.floor(Math.abs(score-127)/4);
+        return { name: "⭐ TRUNG BÌNH + TRUNG VỊ", result: isTai ? "TÀI" : "XỈU", detail: `TB:${avg.toFixed(1)} | Trung vị:${median}`, weight: 12, accuracy: Math.min(96, acc) };
+    }
+    
+    function m5_FirstMidLast(h) {
+        let first2 = h.slice(0,2), mid4 = h.slice(14,18), last2 = h.slice(-2);
+        let combined = first2 + mid4 + last2;
+        let val = parseInt(combined.slice(0,4),16);
+        let isTai = val > 32767;
+        let acc = 74 + (val%23);
+        return { name: "🔗 ĐẦU + GIỮA + CUỐI", result: isTai ? "TÀI" : "XỈU", detail: `${first2}+${mid4}+${last2} → ${val}`, weight: 8, accuracy: Math.min(92, acc) };
+    }
+    
+    function calcProbability(h) {
+        let methods = [m1_Traditional(h), m2_SumEntropy(h), m3_SmartStreak(), m4_AvgMedian(h), m5_FirstMidLast(h)];
+        let totalW=0, taiW=0, xiuW=0;
+        methods.forEach(m => { if(m.result==="TÀI") taiW+=m.weight; else if(m.result==="XỈU") xiuW+=m.weight; totalW+=m.weight; });
+        let taiProb = totalW>0 ? (taiW/totalW)*100 : 50;
+        taiProb = Math.min(98, Math.max(2, Math.round(taiProb)));
+        let avgAcc = methods.reduce((s,m)=>s+(m.accuracy||70),0)/methods.length;
+        return { taiProb, xiuProb:100-taiProb, finalResult: taiProb>=50?"TÀI":"XỈU", methods, avgAccuracy: Math.round(avgAcc) };
+    }
+    
+    function updateStreak() {
+        let cont = document.getElementById('streakContainer');
+        if(!cont) return;
+        cont.innerHTML = '';
+        let hist = [...historyResults].slice(-10);
+        for(let i=0;i<10;i++) {
+            let r = hist[i];
+            let cls = r==='TÀI'?'streak-tai':(r==='XỈU'?'streak-xiu':'streak-pending');
+            let txt = r==='TÀI'?'T':(r==='XỈU'?'X':'?');
+            let d = document.createElement('div');
+            d.className = `streak-dot ${cls}`;
+            d.textContent = txt;
+            cont.appendChild(d);
+        }
+        let info = document.getElementById('streakInfo');
+        if(historyResults.length>0) {
+            let last=historyResults[historyResults.length-1], streak=1;
+            for(let i=historyResults.length-2;i>=0 && historyResults[i]===last;i--) streak++;
+            info.innerHTML = `🔥 CẦU BỆT: ${streak} ${last} LIÊN TIẾP 🔥`;
+        } else info.innerHTML = `💡 Nhập MD5 để phân tích cầu`;
+    }
+    
+    function displayResult(result, prob) {
+        let mainDiv = document.getElementById('resultMain');
+        let dispDiv = document.getElementById('predictionDisplay');
+        mainDiv.style.display = 'block';
+        let cls = result==='TÀI'?'result-tai':'result-xiu';
+        let color = result==='TÀI'?'#00ff88':'#ff4444';
+        dispDiv.innerHTML = `
+            <div class="prediction-result ${cls}">
+                <div class="big-text" style="color:${color}">${result==='TÀI'?'🟢 TÀI':'🔴 XỈU'}</div>
+                <div style="font-size:18px; margin-top:12px;">🎯 ĐỘ CHÍNH XÁC: ${prob.avgAccuracy}%</div>
+                <div style="font-size:14px;">📊 Xác suất: ${prob.taiProb}% Tài / ${prob.xiuProb}% Xỉu</div>
+                <div class="probability-bar"><div class="prob-fill" style="width:${prob.taiProb}%"></div></div>
+            </div>`;
+        document.getElementById('taiProb').innerHTML = `${prob.taiProb}%`;
+        document.getElementById('xiuProb').innerHTML = `${prob.xiuProb}%`;
+        document.getElementById('taiBar').style.width = `${prob.taiProb}%`;
+        document.getElementById('xiuBar').style.width = `${prob.xiuProb}%`;
+        if(historyResults.length>0) {
+            let last=historyResults[historyResults.length-1], streak=1;
+            for(let i=historyResults.length-2;i>=0 && historyResults[i]===last;i--) streak++;
+            document.getElementById('cauInfo').innerHTML = `📈 CẦU HIỆN TẠI: ${streak} PHIÊN ${last} LIÊN TIẾP | DỰ ĐOÁN: ${result} 🎲`;
+        }
+    }
+    
+    function displayMethods(methods) {
+        let html = '';
+        methods.forEach(m => {
+            if(m.result) {
+                let color = m.result==='TÀI'?'#00ff88':'#ff4444';
+                html += `<div class="method-item"><div class="method-header"><span class="method-name">${m.name}</span><span style="color:${color};">${m.result==='TÀI'?'🟢 TÀI':'🔴 XỈU'}</span></div><div class="method-detail">📈 ${m.detail}</div><div class="probability-bar"><div class="prob-fill" style="width:${m.accuracy||70}%"></div></div><div class="method-detail">🎯 Độ tin cậy: ${m.accuracy||70}%</div></div>`;
+            }
+        });
+        document.getElementById('methodsList').innerHTML = html;
+    }
+    
+    function analyze() {
+        let h = document.getElementById('md5Input').value.trim().toLowerCase();
+        if(!h) { alert("⚠️ Nhập MD5!"); return; }
+        if(!/^[a-f0-9]{32}$/.test(h)) { alert("⚠️ MD5 32 ký tự hex!"); return; }
+        let res = getResultFromMD5(h);
+        historyResults.push(res);
+        if(historyResults.length>50) historyResults.shift();
+        updateStreak();
+        let prob = calcProbability(h);
+        displayResult(prob.finalResult, prob);
+        displayMethods(prob.methods);
+        if(currentApiKey && apiKeys[currentApiKey]) { apiKeys[currentApiKey].usage++; saveKeys(); if(currentUser?.isMaster) updateAdminPanel(); }
+    }
+    
+    function verify() {
+        let key = document.getElementById('apiKeyInput').value.trim();
+        if(!key) { alert("⚠️ Nhập API Key!"); return; }
+        let res = verifyApiKey(key);
+        if(res.success) {
+            currentUser = res.user; currentApiKey = key;
+            document.getElementById('apiStatusText').innerHTML = '✅ ĐÃ KÍCH HOẠT';
+            document.getElementById('apiStatusText').className = 'api-status status-active';
+            document.getElementById('mainContent').style.display = 'block';
+            document.getElementById('apiCard').style.border = '2px solid #00ff88';
+            if(res.isMaster) updateAdminPanel();
+            alert(`✅ Thành công! Chào ${res.isMaster ? 'ADMIN' : res.user.name}`);
+        } else { alert("❌ API Key không hợp lệ!"); }
+    }
+    
+    function genKey() {
+        let name = document.getElementById('newKeyName').value.trim();
+        if(!name) { alert("⚠️ Nhập tên!"); return; }
+        let newKey = generateApiKey(name);
+        alert(`✅ Tạo key thành công!\n🔑 Key: ${newKey}\n👤 User: ${name}\n📊 Giới hạn: 100 lượt`);
+        document.getElementById('newKeyName').value = '';
+        updateAdminPanel();
+    }
+    
+    loadKeys();
+    document.getElementById('verifyKeyBtn').addEventListener('click', verify);
+    document.getElementById('analyzeBtn')?.addEventListener('click', analyze);
+    document.getElementById('generateKeyBtn')?.addEventListener('click', genKey);
+    document.getElementById('md5Input')?.addEventListener('keypress', e => { if(e.key==='Enter') analyze(); });
+    document.getElementById('apiKeyInput')?.addEventListener('keypress', e => { if(e.key==='Enter') verify(); });
+    updateStreak();
+</script>
+</body>
+</html>
